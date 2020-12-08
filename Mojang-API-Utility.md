@@ -9,6 +9,7 @@ private static final MojangApi mua = new MojangUtils();
 ##
 
 
+## Avalable Functions
 
 ##### `parseUUID(final String s)`
 
@@ -16,6 +17,8 @@ private static final MojangApi mua = new MojangUtils();
 
  * **Parameters:** `s` <p>
  * **Returns:** `UUID` <p>
+
+##
 
 ##### `getUUIDOfUsername(String username)`
 
