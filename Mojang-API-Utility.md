@@ -11,12 +11,12 @@ private static final MojangApi mua = new MojangUtils();
 
 ## Avalable Functions
 
-##### `parseUUID(final String s)`
+##### `parseUUID(String s)`
 
 <p> Parse to Type: UUID which is not a String but can be converted to one </p>
 
- * **Parameters:** `s` <p>
- * **Returns:** `UUID` <p>
+ * **Input Parameters:** `string` <p>
+ * **Output Returns:** `UUID` <p>
 
 ##
 
@@ -24,5 +24,5 @@ private static final MojangApi mua = new MojangUtils();
 
 <p> Pass In the Playername and it will search for it in the cache if it doesn't exist it will be pulled from mojang's api </p>
 
- * **Parameters:** `username` <p>
- * **Returns:** `UUID` <p>
+ * **Input Parameters:** `username` <p>
+ * **Output Returns:** `UUID` <p>
