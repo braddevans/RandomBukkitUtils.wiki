@@ -1,4 +1,19 @@
-Example build.gradle config
+#### Repository
+```
+repositories {
+    maven { url "https://nexus.breadhub.co.uk/repository/maven-releases/" }
+}
+```
+
+#### Dependency
+```
+dependencies {
+    compile 'uk.co.breadhub:RandomBukkitUtils:1.1_b11'
+}
+```
+
+
+#### Example build.gradle config
 
 ```
 apply plugin: 'java'
