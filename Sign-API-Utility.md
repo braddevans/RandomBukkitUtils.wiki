@@ -2,7 +2,7 @@
 
 #### Add this variable to your class to import the api for use in the file
 ```java
-private static final MojangApi mua = new MojangUtils();
+private static final SignUtilsApi sua = new SignUtils();
 ```
 
 
