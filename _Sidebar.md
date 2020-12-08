@@ -1,5 +1,8 @@
 **Getting Started**
 
+**Home**
+* [[Home Page|Home]]
+
 **Install**
 * [[Install|Gradle-Setup]]
 
