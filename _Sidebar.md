@@ -1,12 +1,13 @@
 **Getting Started**
 
 **Install**
-* [[Install]]
+* [[Install|Gradle-Setup]]
 
 **API**
-* [[Start]]
-* [[FAQ|Frequently-asked-questions]]
-* [[Configuration]]
-* [[Commands|Command-reference]]
-* [[Permissions]]
+* [[Block Utils Api|BlockUtils-API]]
+* [[Item Utils Api|Item-Utils-API]]
+* [[Mojang Utils Api|Mojang-API-Utility]]
+* [[Sign Utils Api|Sign-API-Utility]]
+
+
 
