@@ -22,7 +22,7 @@ private static final MojangApi mua = new MojangUtils();
 
 ##### `getUUIDOfUsername(String username)`
 
-<p> Pass In the Playername and it will search for it in the cache if it doesn't exist it will be pulled from mojang's api </p>
+<p> Pass In the Playername and it will search for it in the Memory cache if it doesn't exist it will be pulled from mojang's api </p>
 
  * **Input Parameters:** `username` <p>
  * **Output Returns:** `UUID` <p>
