@@ -10,14 +10,14 @@ private static final MojangApi mua = new MojangUtils();
 
 
 
-##### `@Override public UUID parseUUID(final String s)`
+##### `parseUUID(final String s)`
 
 <p> Parse to Type: UUID which is not a String but can be converted to one </p>
 
  * **Parameters:** `s` <p>
  * **Returns:** `UUID` <p>
 
-##### `@Override public UUID getUUIDOfUsername(String username)`
+##### `getUUIDOfUsername(String username)`
 
 <p> Pass In the Playername and it will search for it in the cache if it doesn't exist it will be pulled from mojang's api </p>
 
